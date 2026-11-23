@@ -68,4 +68,4 @@ app/src/main/java/com/digitalsanctuary/habittracker/
 ## Authors
 
 - **Siddharth Bhat**: [GitHub @sidxcodes](https://github.com/sidxcodes)
-- **Megha Raykar**
+- **Megha Raykar**: [GitHub @Megharaykar27](https://github.com/Megharaykar27)
